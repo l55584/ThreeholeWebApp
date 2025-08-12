@@ -1,0 +1,569 @@
+{
+    "AppName": {
+        "UNI": "Triple Uni",
+        "HKU": "HKU Pupu",
+        "CUHK": "Ma Liu Shui Beeper",
+        "UST": "Stardust Space Station"
+    },
+    "AppNameTitle": {
+        "UNI": "Triple Uni",
+        "HKU": "HKU Pupu",
+        "CUHK": "Beeper",
+        "UST": "Space Station"
+    },
+    "TeamName": {
+        "HKU": "HKUPootal",
+        "CUHK": "CU Transformer",
+        "UST": "HKUST Stardust"
+    },
+    "Login": {
+        "main_title": "Welcome to Triple Uni!",
+        "main_subtitle": "Sign in to view the treeholes posted by students of various universities in Hong Kong.",
+        "signin_with_wechat": "Sign in with WeChat",
+        "signin_with_microsoft": "Sign in with Outlook",
+        "signin_with_github": "Sign in with GitHub",
+        "signin_with_email": "Sign in / Sign up with Email",
+        "signin_with_password": "Sign in to Organization Account",
+        "privacy_declare_1": "By sign up / sign in, you are indicating that you have read and agree to ",
+        "privacy_declare_2": " and ",
+        "privacy_declare_3": " .",
+        "privacy_declare_agreement": "User Terms of Service",
+        "privacy_declare_privacy": "Privacy Policy",
+        "email_title": "Sign in / Sign up with Email",
+        "email_subtitle": "Enter your educational email address to verify your identity.",
+        "email_placeholder": "Input your educational email",
+        "send_vcode": "Send Verification Code",
+        "vcode_placeholder": "Input your verification code",
+        "login": "Sign In / Sign Up",
+        "password_title": "Sign in to Organization Account",
+        "password_subtitle": "Use by registered associations only.",
+        "account_placeholder": "Input organization account",
+        "password_placeholder": "Input password"
+    },
+    "Ban": {
+        "title": "Description of Account Penalties",
+        "not_permanent_1": "Description of Account Penalties",
+        "not_permanent_2": "You have posted content in {app_name} that is",
+        "not_permanent_3": "Political Content Not Suitable for Public Discussion",
+        "not_permanent_4": "The content violates ",
+        "not_permanent_5": "\"{app_name} User Terms of Service\"",
+        "not_permanent_6": " and related laws and regulations, and your account will be frozen ",
+        "not_permanent_7": " day(s) until ",
+        "not_permanent_8": "This is the ",
+        "not_permanent_9": " time your account has been frozen and the next offense will be a ",
+        "not_permanent_10": " days freeze.",
+        "not_permanent_11": "After the freeze is over your account can resume normal use, please comply with the ",
+        "not_permanent_12": " and related laws and regulations.",
+        "permanent_1": "Description of Account Penalties",
+        "permanent_2": "Your posting in {app_name} violates ",
+        "permanent_3": "\"{app_name} User Terms of Service\"",
+        "permanent_4": " .",
+        "permanent_5": "Your account has been permanently banned."
+    },
+    "Main": {
+        "home": "Home",
+        "search": "Search",
+        "notice": "Notifs",
+        "pm": "PMs",
+        "mine": "Mine",
+        "write": "Post",
+        "org": "Org",
+        "CUCampus": "Campus"
+    },
+    "MiddleHome": {
+        "title": "Home",
+        "topic_all": "All",
+        "topic_rating":"Rating"
+    },
+    "MiddleAbout": {
+        "title": "About Us",
+        "developed_by": "Developed by HKUPootal",
+        "operated_by": "Operated by {team_name}",
+        "log": {
+            "1-0-0": {
+                "1": "The web version of Triple Uni is officially launched~",
+                "2": "Adapts a new UI design style.",
+                "3": "Adapts to multiple screen sizes and supports PWA.",
+                "4": "AI Chatbot Xiaotuo is now accessible on the web."
+            },
+            "1-1-0": {
+                "1": "Adds search suggestions feature.",
+                "2": "Improves mobile UI.",
+                "3": "Fixes some known issues."
+            },
+            "1-2-0": {
+                "1": "Supports Markdown in trehole content.",
+                "2": "Adds hyperlink feature.",
+                "3": "Supports jumping to treeholes and external websites."
+            },
+            "1-3-0": {
+                "1": "Adds Markdown editor on PC to help you edit rich text more easily.",
+                "2": "Launches the \"Sharing\" section, gathering high-quality strategies from 3 schools.",
+                "3": "Adds AI search feature."
+            }
+        }
+    },
+    "MiddleSearch": {
+        "title": "Search",
+        "placeholder": "Search treeholes, courses and more",
+        "default": "Default",
+        "latest": "Latest",
+        "hot": "Hotest",
+        "ai_loading": "AI is summarying...",
+        "ai_expand": "Expand AI summary"
+    },
+    "RatingTopic":{
+        "campus":"campus",
+        "academic":"academic",
+        "career":"career",
+        "food":"food",
+        "travel":"travel",
+        "etc":"others"
+    },
+    "MiddleNotice": {
+        "title": "Notifications",
+        "post_new_comment": "Your treehole #{post_id} has a new comment.",
+        "comment_new_reply": "There's a new reply to your comment on #{post_id}.",
+        "follow_post_update": "The post #{post_id} you're following has an update.",
+        "default": "You have a new notification."
+    },
+    "MiddlePm": {
+        "title": "Messages",
+        "delete": "Delete and block this user",
+        "delete_modal_title": "Delete?",
+        "delete_modal_content": "After deletion, this user's private messages will be blocked and cannot be restored.",
+        "delete_modal_confirm": "Successfully deleted.",
+        "chatbot_name": "Xiaotuo",
+        "chatbot_intro": "Let's chat with AI chatbot Xiaotuo!"
+    },
+    "MiddleMine": {
+        "title": "Homepage of {user_serial}",
+        "post": "Treeholes",
+        "follow": "Following",
+        "more": "More",
+        "audit_user_info": "Edit Profile",
+        "open_setting": "Open Setting",
+        "switch_language": "Switch Language",
+        "switch_account": "Switch Account",
+        "logout": "Log out",
+        "logout_modal_content": "Log out of Triple Uni?"
+    },
+    "MiddleWrite": {
+        "title": "Post",
+        "send": "Post",
+        "topic_null": "Topic",
+        "public_true": "Public",
+        "public_false": "Private",
+        "realname_true": "Realname",
+        "realname_false": "Anonymous",
+        "uni_true": "UNI",
+        "uni_false": "Local",
+        "placeholder": "I'd like to say to the treehole...",
+        "nav_back_warning_title": "Exit?",
+        "nav_back_warning_content": "Treehole drafts will not be saved after exiting.",
+        "preview_image": "View",
+        "delete_image": "Delete",
+        "media_image": "Image",
+        "media_netease": "NetEase CloudMusic",
+        "media_bilibili": "Bilibili",
+        "media_vote": "Poll",
+        "media_quote": "Quote",
+        "media_file": "File",
+        "file_type_not_support": "This file type is not supported.",
+        "preview_media": "View",
+        "delete_media": "Delete",
+        "markdown_placeholder": "Please write using Markdown\nor use the functions provided by the editor"
+    },
+    "MiddleUser": {
+        "title": "Homepage of {user_serial}",
+        "pm": "Private Mesaage",
+        "realname_pm": "Realname Private Mesaage",
+        "anonymous_pm": "Anonymous Private Mesaage"
+    },
+    "MiddleOrg": {
+        "title": "Organization {org_name}",
+        "realname_pm": "Realname Private Mesaage",
+        "anonymous_pm": "Anonymous Private Mesaage",
+        "miniapp_not_support": "The web version does not support jumping to mini programs."
+    },
+    "MiddleEdit": {
+        "title": "Edit Profile",
+        "save": "Save",
+        "not_owned": "(not owned)",
+        "edit_user_id_title": "Edit User ID",
+        "edit_user_id_info": "Can only contain numbers and lowercase letters",
+        "edit_user_id_placeholder": "Input new ID",
+        "exchange_avatar_title": "Avatar Redemption Code",
+        "exchange_avatar_info": "Enter a redemption code to unlock an unowned avatar",
+        "exchange_avatar_placeholder": "Input the code",
+        "exchange": "Get",
+        "user_id_at_least_3_char": "Minimum 3 characters for user ID.",
+        "user_id_illegal": "User ID can only contain numbers and lowercase letters."
+    },
+    "MiddlePostDetail": {
+        "title": "Treehole",
+        "vote_not_vote_yet": "You haven't voted yet.",
+        "vote_have_already_vote": "You have choose: ",
+        "function_miniapp_not_support": "The web version does not support jumping to mini programs.",
+        "copy_link_success": "You've copied the treehole link.",
+        "copy_link_fail": "Link copying failed.",
+        "delete_title": "Delete the treehole?",
+        "delete_content": "After deletion, the treehole cannot be restored.",
+        "delete_comment_title": "Delete the comment?",
+        "delete_comment_content": "After deletion, the comment cannot be restored.",
+        "menu_share": "Copy Link",
+        "menu_private": "Set as Private",
+        "menu_public": "Set as Public",
+        "menu_delete": "Delete",
+        "menu_follow": "Follow",
+        "menu_unfollow": "Unfollow",
+        "menu_realname_pm": "Realname Private Mesaage",
+        "menu_anonymous_pm": "Anonymous Private Mesaage",
+        "translate": "Translate",
+        "post_owner": "Owner",
+        "is_me": "(Me)",
+        "hku_group_title": "Join WeChat Group: ",
+        "hku_group_app_name": "HKUer Find Group"
+    },
+    "MiddleRatingDetail": {
+        "title": "Treehole",
+        "vote_not_vote_yet": "You haven't voted yet.",
+        "vote_have_already_vote": "You have choose: ",
+        "function_miniapp_not_support": "The web version does not support jumping to mini programs.",
+        "copy_link_success": "You've copied the treehole link.",
+        "copy_link_fail": "Link copying failed.",
+        "delete_title": "Delete the treehole?",
+        "delete_content": "After deletion, the treehole cannot be restored.",
+        "delete_comment_title": "Delete the comment?",
+        "delete_comment_content": "After deletion, the comment cannot be restored.",
+        "menu_share": "Copy Link",
+        "menu_private": "Set as Private",
+        "menu_public": "Set as Public",
+        "menu_delete": "Delete",
+        "menu_follow": "Follow",
+        "menu_unfollow": "Unfollow",
+        "menu_realname_pm": "Realname Private Mesaage",
+        "menu_anonymous_pm": "Anonymous Private Mesaage",
+        "translate": "Translate",
+        "post_owner": "Owner",
+        "is_me": "(Me)",
+        "hku_group_title": "Join WeChat Group: ",
+        "hku_group_app_name": "HKUer Find Group",
+        "ratingset": "Rating Set",
+        "NoticeOfDetailEntrance": "click the item title or image for detail, click the star to quick rate",
+        "YourRating":"Your Rating"
+    },
+        "RatingScoreTrans":{
+        "1": "Nightmare 0.5 (Rate with caution)",
+        "2": "Terrible 1",
+        "3": "Bad 1.5",
+        "4": "Below Average 2",
+        "5": "Average 2.5",
+        "6": "Above Average 3",
+        "7": "Good 3.5",
+        "8": "Very Good 4",
+        "9": "Excellent 4.5",
+        "10":"Outstanding 5 (Rate with caution)"
+    },
+    "RightRecommend": {
+        "agreement": "User Terms of Service",
+        "privacy": "Privacy Policy",
+        "about": "About Us"
+    },
+    "RightChat": {
+        "title": "Messages of {user_alias}",
+        "copy": "Copy",
+        "copy_success": "Successfully copied.",
+        "copy_fail": "Copying failed.",
+        "delete": "Delete",
+        "delete_success": "Successfully deleted.",
+        "null_title": "Select a Chat",
+        "null_content": "Select a chat from the list on the left to start the conversation."
+    },
+    "RightChatbot": {
+        "title": "AI Chatbot - Xiaotuo",
+        "loading": "AI is thinking...",
+        "cannot_be_empty": "The message cannot be empty."
+    },
+    "RightWrite": {
+        "choose_topic": "Choose a Topic",
+        "public": "Public",
+        "realname": "Realname",
+        "uni": "Sync to UNI",
+        "markdown": "Markdown",
+        "insert": "Insert",
+        "post": "Post"
+    },
+    "OrgMain": {
+        "title": "Organization"
+    },
+    "One": {
+        "load_more": "Show More",
+        "translate": "Translate",
+        "hku_group_title": "Join WeChat Group: "
+    },
+    "Banner": {
+        "miniapp": "The web version does not support jumping to mini programs.",
+        "inner": "The web version does not support opening this link."
+    },
+    "Modal": {
+        "title": "Notification",
+        "content": "System Error",
+        "error": "Error",
+        "confirm": "Confirm",
+        "cancel": "Cancel",
+        "terms_title": "User Terms of Service and Privacy Policy has been updated.",
+        "terms_1": "You need to agree to our latest version of ",
+        "terms_2": " and ",
+        "terms_3": " to continue using this service.",
+        "terms_agreement": "User Terms of Service",
+        "terms_privacy": "Privacy Policy",
+        "terms_confirm": "Agree",
+        "terms_cancel": "Disagree and Exit"
+    },
+    "Reply": {
+        "title": "Comment",
+        "send": "Send",
+        "realname": "Real Name",
+        "placeholder": "Want to say something to the Owner?"
+    },
+    "Report": {
+        "title": "Report",
+        "send": "Send",
+        "placeholder": "Please specify the reason for your report"
+    },
+    "Media": {
+        "netease_title": "Add NetEase CloudMusic",
+        "netease_info": "Please paste link to the NetEase song (can contain text)",
+        "netease_placeholder": "Paste the link",
+        "netease_button": "Get",
+        "bilibili_title": "Add BiliBili Video",
+        "bilibili_info": "Please paste link to the Bilibili video or BV of the video",
+        "bilibili_placeholder": "Paste link or BV",
+        "bilibili_button": "Get",
+        "quote_title": "Quote Treehole",
+        "quote_info": "Please enter treehole number and floor (if quoting the owner, leave the floor blank)",
+        "quote_placeholder_post_id": "Please input treehole number",
+        "quote_placeholder_comment_order": "Please input treehole floor(if quoting the owner, leave it blank)",
+        "quote_button": "Get",
+        "quote_post_id_error": "Treehole number is wrong, please check.",
+        "quote_comment_order_error": "Floor is wrong, please check.",
+        "vote_title": "Add Poll",
+        "vote_button": "Set",
+        "vote_multi_true": "Multiple Choice",
+        "vote_multi_false": "Single Choice",
+        "vote_title_placeholder": "Please input the title",
+        "vote_option_placeholder": "Please input the option",
+        "vote_add_option": "Add an option"
+    },
+    "LoadMore": {
+        "no_more": "Nothing more."
+    },
+    "Notice": {
+        "title": "Notification"
+    },
+    "Webpush": {
+        "success": "Successfully turned on notifications!",
+        "deny_title": "It's seems that you're rejecting all notifications.",
+        "deny_content": "We will not send you harassing messages, only alerts about comments, replies and private messages to you. To turn on notifications, please do so in your browser/system settings.",
+        "login_title": "Turn on notifications?",
+        "login_content": "Don't miss comments, replies, private messages to you, and the updates of your following treeholes!",
+        "follow_title": "Turn on notifications?",
+        "follow_content": "Don't miss the treehole's updates! We'll let you know when this treehole updates.",
+        "post_title": "Turn on notifications?",
+        "post_content": "Stay tuned! We'll let you know when someone comments on your treehole.",
+        "comment_title": "Turn on notifications?",
+        "comment_content": "Stay tuned! We'll let you know when your comment receives a reply.",
+        "pm_title": "Turn on notifications?",
+        "pm_content": "Don't miss private messages! With notifications turned on, we'll keep you informed of new private messages."
+    },
+    "Install": {
+        "wechat_title": "Open with your browser for a better experience",
+        "wechat_content": "Click on the top right corner ··· and choose to open it with your browser.",
+        "ios_safari_title": "Save to home screen for a better experience",
+        "ios_safari_content": "Choose \"Share\" => \"Add To Home Screen\" to get the Web App experience.",
+        "ios_safari_title_again": "Are you sure you want to skip?",
+        "ios_safari_content_again": "Saving this web to home screen can really leads to a better experience. Choose \"Share\" => \"Add To Home Screen\" to get the Web App experience.",
+        "ios_nonsafari_title": "Open with Safari for a better experience",
+        "ios_nonsafari_content": "This site is adapted for Safari, so please open it with the latest version of Safari.",
+        "android_chrome_title": "Install for a better experience",
+        "android_chrome_content": "Install Triple Uni to home page to get the Web App experience.",
+        "android_nonchrome_title": "Open with Chrome for a better experience",
+        "android_nonchrome_content": "This site is adapted for Chrome, so please open it with the latest version of Chrome."
+    },
+    "Request": {
+        "error": "System Error",
+        "network_error": "Request failed, please check network connection.",
+        "802": "The user does not exist.",
+        "803": "Your account has been frozen.",
+        "804": "Your account has been permanently banned.",
+        "805": "No permission to call this API.",
+        "901": "The system is under maintenance. Check back in a little while.",
+        "903": "Parameter Error"
+    },
+    "Time": {
+        "today": "Today",
+        "yesterday": "Yestarday",
+        "the_day_before_yesterday": "2 days ago"
+    },
+    "/comment/post": {
+        "200": "Successfully posted!",
+        "400": "Contains content not suitable for this platform, please check.",
+        "401": "Contains content not suitable for this platform, please check.",
+        "402": "You've been banned from posting until {silence_until} . Please be kind!",
+        "500": "Please input content.",
+        "501": "Internal error, please refresh and try again.",
+        "502": "Internal error, please refresh and try again."
+    },
+    "/comment/delete": {
+        "200": "Successfully deleted.",
+        "400": "This comment is locked and cannot be deleted.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/info/avatar": {
+        "500": "Internal error, please refresh and try again."
+    },
+    "/notice/read": {
+        "400": "Internal error, please refresh and try again."
+    },
+    "/post/list/search": {
+        "500": "Please input what you want to search."
+    },
+    "/post/list/topic": {
+        "500": "Please choose the topic first."
+    },
+    "/post/list/user": {
+        "400": "The user does not exist, please check.",
+        "500": "Please provide User ID.",
+        "501": "Please select the university the user belongs to."
+    },
+    "/post/single/delete": {
+        "200": "Successfully deleted.",
+        "400": "This treehole is locked and cannot be deleted.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/post/single/follow": {
+        "200": "Start following ⭐w⭐",
+        "201": "Successfully unfollowed.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/post/single/get": {
+        "400": "This treehole seems to have disappeared.  >.<",
+        "500": "Please select the treehole you want to view."
+    },
+    "/post/single/private": {
+        "200": "Successfully set as private.",
+        "400": "This treehole is locked and cannot be set as private.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/post/single/public": {
+        "200": "Successfully set as public.",
+        "400": "This treehole is locked and cannot be set as public.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/post/single/post": {
+        "200": "A new treehole is born. ⭐",
+        "400": "Contains content not suitable for this platform, please check.",
+        "401": "Contains content not suitable for this platform, please check.",
+        "402": "You've been banned from posting until {silence_until} . Please be kind!",
+        "500": "Please input content.",
+        "501": "Please choose the topic first.",
+        "502": "Internal error, please refresh and try again.",
+        "503": "Internal error, please refresh and try again."
+    },
+    "/post/single/report": {
+        "200": "Report successful, we will review it as soon as possible.",
+        "500": "Internal error, please refresh and try again.",
+        "501": "Please specify the reason for your report."
+    },
+    "/post/media/netease/create": {
+        "400": "Wrong link, failed to get.",
+        "401": "Wrong link, failed to get.",
+        "402": "Wrong link, failed to get.",
+        "500": "Please input the link to the NetEase song."
+    },
+    "/post/media/bilibili/create": {
+        "400": "Wrong link, failed to get.",
+        "500": "Please input the link to the Bilibili video or the BV of the video."
+    },
+    "/post/media/quote/create": {
+        "400": "Treehole does not exist, please check.",
+        "500": "Please input number of the treehole."
+    },
+    "/post/media/vote/create": {
+        "400": "Please add at least one option.",
+        "401": "Multiple choice please add at least two options.",
+        "500": "Internal error, please refresh and try again.",
+        "501": "Please enter the title.",
+        "502": "Internal error, please refresh and try again."
+    },
+    "/post/media/vote/vote": {
+        "200": "Successfully voted.",
+        "201": "Successfully unvoted.",
+        "400": "Internal error, please refresh and try again.",
+        "500": "Internal error, please refresh and try again."
+    },
+    "/pm/message/send": {
+        "400": "You've been banned from posting until {silence_until} . Please be kind!",
+        "501": "Please input content."
+    },
+    "/user/avatar/exchange": {
+        "200": "The redemption was successful. Go get your new avatar now!",
+        "400": "The redemption code is wrong :(",
+        "401": "You've already got this collection `^`",
+        "402": "You've already got this collection `^`",
+        "500": "Please input the redemption code."
+    },
+    "/user/profile/org": {
+        "400": "What?! This organization has been disappeared!?（⊙口⊙）",
+        "500": "Please provide User ID"
+    },
+    "/user/profile/update": {
+        "200": "Successfully saved.",
+        "400": "This ID has been taken by someone else :(",
+        "401": "You don't have this avatar yet :P",
+        "500": "Please input your new User ID.",
+        "501": "Please choose new avatar."
+    },
+    "/user/profile/visit": {
+        "400": "What?! This user has been disappeared!?（⊙口⊙）",
+        "500": "Please provide User ID.",
+        "501": "Please select the university the user belongs to."
+    },
+    "/user/register/web/email": {
+        "200": "Email sent, please check your inbox (and spam).",
+        "400": "Your email is not on the supported list, please enter the educational email address provided by the university.",
+        "401": "Your email is not formatted correctly, please check.",
+        "402": "Please log in with numeric ID.",
+        "500": "Please input your eductional email address."
+    },
+    "/user/register/web/verify": {
+        "400": "Your email is not on the supported list, please enter the educational email address provided by the university.",
+        "401": "The verification code is wrong, please check.",
+        "402": "Please use the password to sign in to your organization account.",
+        "500": "Your email is not on the supported list, please enter the educational email address provided by the university.",
+        "501": "Internal error, please refresh and try again.",
+        "502": "Please input the verification code.",
+        "503": "Internal error, please refresh and try again.",
+        "504": "Internal error, please refresh and try again."
+    },
+    "/user/register/web/org": {
+        "400": "The password is wrong, please check.",
+        "401": "The account doesn't exist.",
+        "500": "Please input the account.",
+        "501": "Please input the password."
+    },
+    "/user/register/web/sso": {
+        "400": "Login failed, please retry.",
+        "401": "This account doesn't exits."
+    },
+    "/org/article/post": {
+        "200": "Successly posted.",
+        "400": "The link is incorrect, please check.",
+        "401": "The link is incorrect, please check.",
+        "402": "The link is incorrect, please check.",
+        "500": "Please input the article link.",
+        "501": "Please choose whether to open the comment area.",
+        "502": "Please input the content."
+    }
+}

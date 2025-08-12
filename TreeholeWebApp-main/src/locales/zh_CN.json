@@ -1,0 +1,602 @@
+{
+    "AppName": {
+        "UNI": "Triple Uni",
+        "HKU": "HKU 噗噗",
+        "CUHK": "马料水哔哔机",
+        "UST": "Stardust 科大空间站"
+    },
+    "AppNameTitle": {
+        "UNI": "Triple Uni",
+        "HKU": "HKU噗噗",
+        "CUHK": "马料水哔哔机",
+        "UST": "科大空间站"
+    },
+    "TeamName": {
+        "HKU": "HKUPootal",
+        "CUHK": "CU 转换器",
+        "UST": "Stardust 科大星尘"
+    },
+    "Login": {
+        "main_title": "欢迎使用 Triple Uni !",
+        "main_subtitle": "登录以查看香港各校学生发布的树洞",
+        "signin_with_wechat": "微信扫码登录",
+        "signin_with_microsoft": "Outlook 邮箱登录",
+        "signin_with_github": "GitHub 账号登录",
+        "signin_with_email": "邮箱验证码登录/注册",
+        "signin_with_password": "社团账号登录",
+        "privacy_declare_1": "登录即代表你已阅读并同意 ",
+        "privacy_declare_2": " 和 ",
+        "privacy_declare_3": " 。",
+        "privacy_declare_agreement": "用户服务协议",
+        "privacy_declare_privacy": "隐私政策",
+        "email_title": "邮箱验证码登录/注册",
+        "email_subtitle": "输入你的教育邮箱以验证身份",
+        "email_placeholder": "在此处输入你的教育邮箱",
+        "send_vcode": "发送验证码",
+        "vcode_placeholder": "在此处输入验证码",
+        "login": "登录",
+        "password_title": "社团账号登录",
+        "password_subtitle": "仅限已登记的社团使用",
+        "account_placeholder": "在此处输入社团账号",
+        "password_placeholder": "在此处输入密码"
+    },
+    "Ban": {
+        "title": "账号处罚说明",
+        "not_permanent_1": "账号处罚说明",
+        "not_permanent_2": "你在「{app_name}」中发表的内容涉及",
+        "not_permanent_3": "不宜公开讨论的政治内容",
+        "not_permanent_4": "该内容违反了 ",
+        "not_permanent_5": "《{app_name}用户服务协议》",
+        "not_permanent_6": " 及相关法律法规，你的账号将被冻结 ",
+        "not_permanent_7": " 天至",
+        "not_permanent_8": "这是你的帐号第 ",
+        "not_permanent_9": " 次被冻结，下一次违规将被冻结 ",
+        "not_permanent_10": " 天。",
+        "not_permanent_11": "冻结结束后你的账号可以恢复正常使用，请你遵守 ",
+        "not_permanent_12": " 及相关法律法规。",
+        "permanent_1": "账号处罚说明",
+        "permanent_2": "你在「{app_name}」中发表的内容违反了",
+        "permanent_3": "《{app_name}用户服务协议》",
+        "permanent_4": "。",
+        "permanent_5": "你的账号已被永久封禁"
+    },
+    "Main": {
+        "home": "主页",
+        "search": "搜索",
+        "notice": "通知",
+        "pm": "私信",
+        "mine": "我的",
+        "write": "发布",
+        "org": "社团",
+        "CUCampus": "Campus"
+    },
+    "MiddleHome": {
+        "title": "主页",
+        "topic_all": "全部",
+        "topic_rating":"评分"
+    },
+    "MiddleAbout": {
+        "title": "关于我们",
+        "developed_by": "由 HKUPootal 开发",
+        "operated_by": "由 {team_name} 运营",
+        "log": {
+            "1-0-0": {
+                "1": "网页版 Triple Uni 正式上线～",
+                "2": "采用全新的UI设计风格",
+                "3": "适配多种屏幕尺寸，支持PWA",
+                "4": "聊天机器人小妥现在可以在网页端访问了"
+            },
+            "1-1-0": {
+                "1": "新增搜索建议功能",
+                "2": "优化了移动端UI",
+                "3": "修复了一些已知问题"
+            },
+            "1-2-0": {
+                "1": "新增树洞对 Markdown 的支持",
+                "2": "新增树洞超链接功能",
+                "3": "支持跳转到树洞以及外部网站"
+            },
+            "1-3-0": {
+                "1": "PC端新增 Markdown 编辑器，帮助你更轻松的编辑富文本",
+                "2": "「分享」分区新上线，汇聚港校精品攻略",
+                "3": "新增 AI 搜索功能"
+            }
+        }
+    },
+    "MiddleSearch": {
+        "title": "搜索",
+        "placeholder": "搜索树洞、课程以及更多",
+        "default": "默认",
+        "latest": "最新",
+        "hot": "最热",
+        "ai_loading": "AI总结中...",
+        "ai_expand": "展开AI总结"
+    },
+    "RatingTopic":{
+        "campus":"校园",
+        "academic":"学业",
+        "career":"职业",
+        "food":"美食",
+        "travel":"旅游",
+        "etc":"其它"
+    },
+    "MiddleNotice": {
+        "title": "通知",
+        "post_new_comment": "你的树洞 #{post_id} 有一条新评论",
+        "comment_new_reply": "你在 #{post_id} 的评论有一条新回复",
+        "follow_post_update": "你围观的树洞 #{post_id} 有更新",
+        "default": "你有一条新通知"
+    },
+    "MiddlePm": {
+        "title": "私信",
+        "delete": "删除并屏蔽用户",
+        "delete_modal_title": "确认删除？",
+        "delete_modal_content": "删除后将屏蔽对方的私信，且无法恢复",
+        "delete_modal_confirm": "删除成功",
+        "chatbot_name": "小妥",
+        "chatbot_intro": "快来跟AI聊天机器人小妥聊聊吧～"
+    },
+    "MiddleMine": {
+        "title": "{user_serial} 的主页",
+        "post": "树洞",
+        "follow": "围观",
+        "more": "更多",
+        "audit_user_info": "编辑用户资料",
+        "open_setting": "打开设置",
+        "switch_language": "切换语言",
+        "switch_account": "切换账号",
+        "logout": "退出登录",
+        "logout_modal_content": "确认退出登录？"
+    },
+    "MiddleWrite": {
+        "title": "发布树洞",
+        "send": "发布",
+        "topic_null": "选择话题",
+        "public_true": "公开",
+        "public_false": "私密",
+        "realname_true": "实名",
+        "realname_false": "匿名",
+        "uni_true": "UNI",
+        "uni_false": "本校",
+        "placeholder": "我想对树洞说...",
+        "nav_back_warning_title": "确认返回？",
+        "nav_back_warning_content": "返回后树洞草稿将不会被保存",
+        "preview_image": "查看",
+        "delete_image": "删除",
+        "media_image": "图片",
+        "media_netease": "网易云音乐",
+        "media_bilibili": "Bilibili",
+        "media_vote": "投票",
+        "media_quote": "引用",
+        "media_file": "文件",
+        "file_type_not_support": "不支持该文件类型",
+        "preview_media": "查看",
+        "delete_media": "删除",
+        "markdown_placeholder": "请使用 Markdown 编写\n或使用编辑器提供的功能"
+    },
+    "MiddleUser": {
+        "title": "{user_serial} 的主页",
+        "pm": "私信",
+        "realname_pm": "实名私信",
+        "anonymous_pm": "匿名私信"
+    },
+    "MiddleOrg": {
+        "title": "{org_name} 的社团主页",
+        "realname_pm": "实名私信",
+        "anonymous_pm": "匿名私信",
+        "miniapp_not_support": "网页版暂不支持打开微信小程序"
+    },
+    "MiddleEdit": {
+        "title": "编辑用户资料",
+        "save": "保存",
+        "not_owned": "（未拥有）",
+        "edit_user_id_title": "编辑用户ID",
+        "edit_user_id_info": "只能含有数字和小写字母",
+        "edit_user_id_placeholder": "请输入新用户ID",
+        "exchange_avatar_title": "头像兑换码",
+        "exchange_avatar_info": "输入兑换码以解锁未拥有的头像",
+        "exchange_avatar_placeholder": "请输入兑换码",
+        "exchange": "兑换",
+        "user_id_at_least_3_char": "用户ID最短3位",
+        "user_id_illegal": "用户ID只能含有数字和小写字母"
+    },
+    "MiddlePostDetail": {
+        "title": "树洞",
+        "vote_not_vote_yet": "你尚未投票",
+        "vote_have_already_vote": "你已选择：",
+        "function_miniapp_not_support": "网页版暂不支持打开微信小程序",
+        "copy_link_success": "树洞链接复制成功",
+        "copy_link_fail": "链接复制失败",
+        "delete_title": "确认删除树洞？",
+        "delete_content": "删除后将无法恢复",
+        "delete_comment_title": "确认删除评论？",
+        "delete_comment_content": "删除后将无法恢复",
+        "menu_share": "复制链接",
+        "menu_private": "设为私密",
+        "menu_public": "设为公开",
+        "menu_delete": "删除",
+        "menu_follow": "围观",
+        "menu_unfollow": "取消围观",
+        "menu_realname_pm": "实名私信",
+        "menu_anonymous_pm": "匿名私信",
+        "translate": "翻译",
+        "post_owner": "洞主",
+        "is_me": "(你)",
+        "hku_group_title": "加入群聊：",
+        "hku_group_app_name": "HKUer找群",
+        "hku_group_scan": "请使用微信扫码加群"
+    },
+    "MiddleRatingDetail": {
+        "title": "评分",
+        "vote_not_vote_yet": "你尚未投票",
+        "vote_have_already_vote": "你已选择：",
+        "function_miniapp_not_support": "网页版暂不支持打开微信小程序",
+        "copy_link_success": "树洞链接复制成功",
+        "copy_link_fail": "链接复制失败",
+        "delete_title": "确认删除树洞？",
+        "delete_content": "删除后将无法恢复",
+        "delete_comment_title": "确认删除评论？",
+        "delete_comment_content": "删除后将无法恢复",
+        "menu_share": "复制链接",
+        "menu_private": "设为私密",
+        "menu_public": "设为公开",
+        "menu_delete": "删除",
+        "menu_follow": "围观",
+        "menu_unfollow": "取消围观",
+        "menu_realname_pm": "实名私信",
+        "menu_anonymous_pm": "匿名私信",
+        "translate": "翻译",
+        "post_owner": "洞主",
+        "is_me": "(你)",
+        "hku_group_title": "加入群聊：",
+        "hku_group_app_name": "HKUer找群",
+        "hku_group_scan": "请使用微信扫码加群",
+        "ratingset": "评分合集",
+        "NoticeOfDetailEntrance": "点击条目标题或图片查看条目详情，点击星星快速评分",
+        "YourRating":"你的评价"
+    },
+    "RatingScoreTrans":{
+        "1": "难以接受 0.5 (请谨慎评价)",
+        "2": "很差 1",
+        "3": "差 1.5",
+        "4": "较差 2",
+        "5": "不过不失 2.5",
+        "6": "还行 3",
+        "7": "推荐 3.5",
+        "8": "力荐 4",
+        "9": "神 4.5",
+        "10":"超神 5 (请谨慎评价)"
+    },
+    "RightRecommend": {
+        "agreement": "用户服务协议",
+        "privacy": "隐私政策",
+        "about": "关于我们"
+    },
+    "RightChat": {
+        "title": "{user_alias} 的私信",
+        "copy": "复制",
+        "copy_success": "复制成功",
+        "copy_fail": "复制失败，请手动复制",
+        "delete": "删除",
+        "delete_success": "删除成功",
+        "null_title": "选择一个聊天",
+        "null_content": "从左侧列表中选择一个聊天以开始对话"
+    },
+    "RightChatbot": {
+        "title": "聊天机器人 - 小妥",
+        "loading": "AI思考中...",
+        "cannot_be_empty": "内容不能为空"
+    },
+    "RightWrite": {
+        "choose_topic": "选择话题",
+        "public": "公开发布",
+        "realname": "实名发布",
+        "uni": "同步到UNI",
+        "markdown": "Markdown（富文本编辑）",
+        "insert": "插入",
+        "post": "发布"
+    },
+    "OrgMain": {
+        "title": "社团后台"
+    },
+    "One": {
+        "load_more": "查看完整树洞",
+        "translate": "翻译",
+        "hku_group_title": "加入群聊："
+    },
+    "Banner": {
+        "miniapp": "网页版不支持跳转小程序",
+        "inner": "网页版不支持打开该链接"
+    },
+    "Modal": {
+        "title": "提示",
+        "content": "系统错误",
+        "error": "错误",
+        "confirm": "确认",
+        "cancel": "取消",
+        "terms_title": "用户服务协议和隐私政策已更新",
+        "terms_1": "你需要同意我们最新版本的 ",
+        "terms_2": " 和 ",
+        "terms_3": " 才能继续使用我们的服务。",
+        "terms_agreement": "用户服务协议",
+        "terms_privacy": "隐私政策",
+        "terms_confirm": "同意",
+        "terms_cancel": "不同意并退出"
+    },
+    "Reply": {
+        "title": "评论",
+        "send": "发送",
+        "realname": "实名回复",
+        "placeholder": "想对洞主说些什么？"
+    },
+    "Report": {
+        "title": "举报",
+        "send": "发送",
+        "placeholder": "请具体说明举报理由"
+    },
+    "Media": {
+        "netease_title": "添加网易云音乐",
+        "netease_info": "请粘贴网易云音乐歌曲链接或者分享链接（可包含文字）",
+        "netease_placeholder": "粘贴链接",
+        "netease_button": "获取",
+        "bilibili_title": "添加 BiliBili 视频",
+        "bilibili_info": "请粘贴视频链接或BV号",
+        "bilibili_placeholder": "粘贴链接或BV号",
+        "bilibili_button": "获取",
+        "quote_title": "引用树洞",
+        "quote_info": "请输入树洞号和楼层（如果引用洞主，楼层留空）",
+        "quote_placeholder_post_id": "请输入树洞号",
+        "quote_placeholder_comment_order": "请输入楼层（如果引用洞主，楼层留空）",
+        "quote_button": "获取",
+        "quote_post_id_error": "树洞号有误，请检查",
+        "quote_comment_order_error": "楼层有误，请检查",
+        "vote_title": "添加投票",
+        "vote_button": "设置",
+        "vote_multi_true": "多选",
+        "vote_multi_false": "单选",
+        "vote_title_placeholder": "请输入投票标题",
+        "vote_option_placeholder": "请输入投票选项",
+        "vote_add_option": "新增选项",
+        "post_warning_tag": {
+            "none": "无",
+            "nsfw": "NSFW",
+            "sex": "性相关",
+            "controversial": "引战",
+            "gross": "令人不适"
+        }
+    },
+    "LoadMore": {
+        "no_more": "已经到底了"
+    },
+    "Notice": {
+        "title": "通知"
+    },
+    "Webpush": {
+        "success": "成功开启通知！",
+        "deny_title": "看起来你好像拒绝了所有通知",
+        "deny_content": "我们不会向你发送骚扰信息，只会提醒对你的评论、回复和私信。如需开启通知，请在浏览器/系统设置中操作。",
+        "login_title": "开启通知功能？",
+        "login_content": "不要错过对你的评论、回复、私信以及你围观树洞的更新！",
+        "follow_title": "开启通知功能？",
+        "follow_content": "不要错过围观树洞的更新！当洞主更新时，我们会通知你。",
+        "post_title": "开启通知功能？",
+        "post_content": "保持关注！当有人评论你的树洞时，我们会通知你。",
+        "comment_title": "开启通知功能？",
+        "comment_content": "保持关注！当你的评论收到回复时，我们会通知你。",
+        "pm_title": "开启通知功能？",
+        "pm_content": "不要错过私信消息！开启通知功能后，我们会及时通知你新的私信消息。"
+    },
+    "Install": {
+        "wechat_title": "使用浏览器打开体验更佳",
+        "wechat_content": "点击右上角···，选择使用浏览器打开。",
+        "ios_safari_title": "保存到主屏幕后体验更佳",
+        "ios_safari_content": "浏览器选择「分享」=> 「保存到主屏幕」，获取独立Web App体验。",
+        "ios_safari_title_again": "你确定要跳过吗？",
+        "ios_safari_content_again": "保存到主屏幕后体验真的会更好。浏览器选择「分享」=> 「保存到主屏幕」，获取独立Web App体验。",
+        "ios_nonsafari_title": "使用 Safari 打开体验更佳",
+        "ios_nonsafari_content": "此网站针对 Safari 进行适配，请使用 Safari 打开。",
+        "android_chrome_title": "安装后体验更佳",
+        "android_chrome_content": "将 Triple Uni 安装到桌面，获取独立Web App体验。",
+        "android_nonchrome_title": "使用 Chrome 打开体验更佳",
+        "android_nonchrome_content": "此网站针对 Chrome 进行适配，请使用最新版 Chrome 打开。"
+    },
+    "Request": {
+        "error": "系统错误",
+        "network_error": "请求失败，请检查网络连接",
+        "802": "该用户不存在",
+        "803": "你的账号已被冻结",
+        "804": "你的账号已被永久封禁",
+        "805": "无权限调用该接口",
+        "901": "系统正在维护中，过一会再来看看吧～",
+        "903": "参数错误"
+    },
+    "Time": {
+        "today": "今天",
+        "yesterday": "昨天",
+        "the_day_before_yesterday": "前天"
+    },
+    "/comment/post": {
+        "200": "发布成功",
+        "400": "含有不宜发表的内容",
+        "401": "含有不宜发表的内容",
+        "402": "你已被禁言至 {silence_until} ，请注意友善发言",
+        "500": "请输入评论内容",
+        "501": "内部错误，请刷新后重试",
+        "502": "内部错误，请刷新后重试"
+    },
+    "/comment/delete": {
+        "200": "删除成功",
+        "400": "这条评论已被锁定，无法删除",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/info/avatar": {
+        "500": "内部错误，请刷新后重试"
+    },
+    "/notice/read": {
+        "400": "内部错误，请刷新后重试"
+    },
+    "/post/list/search": {
+        "500": "请输入搜索关键词"
+    },
+    "/post/list/topic": {
+        "500": "请选择话题"
+    },
+    "/post/list/user": {
+        "400": "不存在该用户，请检查",
+        "500": "请提供用户ID",
+        "501": "请选择用户所属学校"
+    },
+    "/post/single/delete": {
+        "200": "删除成功",
+        "400": "这条树洞已被锁定，无法删除",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/post/single/follow": {
+        "200": "开始围观⭐w⭐",
+        "201": "停止了围观",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/post/single/get": {
+        "400": "这条树洞好像不见了>.<",
+        "500": "请选择要查看的树洞"
+    },
+    "/post/single/private": {
+        "200": "已设置为私密",
+        "400": "这条树洞已被锁定，无法设为私密",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/post/single/public": {
+        "200": "已设置为公开",
+        "400": "这条树洞已被锁定，无法设为公开",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/post/single/post": {
+        "200": "新的树洞诞生了⭐",
+        "400": "含有不宜发表的内容",
+        "401": "含有不宜发表的内容",
+        "402": "你已被禁言至 {silence_until} ，请注意友善发言",
+        "500": "请输入树洞内容",
+        "501": "请先选择话题",
+        "502": "内部错误，请刷新后重试",
+        "503": "内部错误，请刷新后重试"
+    },
+    "/post/single/report": {
+        "200": "举报成功，我们会尽快处理",
+        "500": "内部错误，请刷新后重试",
+        "501": "请输入举报原因"
+    },
+    "/post/media/netease/create": {
+        "400": "链接有误，获取失败",
+        "401": "链接有误，获取失败",
+        "402": "链接有误，获取失败",
+        "500": "请输入网易云分享链接"
+    },
+    "/post/media/bilibili/create": {
+        "400": "链接有误，获取失败",
+        "500": "请输入视频链接或BV号"
+    },
+    "/post/media/quote/create": {
+        "400": "树洞不存在，请检查",
+        "500": "请输入树洞号"
+    },
+    "/post/media/vote/create": {
+        "400": "请至少添加一个选项",
+        "401": "多选请至少添加两个选项",
+        "500": "内部错误，请刷新后重试",
+        "501": "请输入投票标题",
+        "502": "内部错误，请刷新后重试"
+    },
+    "/post/media/vote/vote": {
+        "200": "投票成功",
+        "201": "取消投票成功",
+        "400": "内部错误，请刷新后重试",
+        "500": "内部错误，请刷新后重试"
+    },
+    "/pm/message/send": {
+        "400": "你已被禁言至 {silence_until} ，请注意友善发言",
+        "501": "请输入私信内容"
+    },
+    "/user/avatar/exchange": {
+        "200": "兑换成功，快去换上新头像吧～",
+        "400": "兑换码有误:(",
+        "401": "你已经拥有它啦`^`",
+        "402": "你已经拥有它啦`^`",
+        "500": "请输入兑换码"
+    },
+    "/user/profile/org": {
+        "400": "这个社团居然消失了（⊙口⊙）",
+        "500": "请提供用户ID"
+    },
+    "/user/profile/update": {
+        "200": "修改成功",
+        "400": "这个id被别人抢注了:(",
+        "401": "你还未拥有这个头像:P",
+        "500": "请输入新ID",
+        "501": "请选择新头像"
+    },
+    "/user/profile/visit": {
+        "400": "这名用户居然消失了（⊙口⊙）",
+        "500": "请提供用户ID",
+        "501": "请选择用户所属学校"
+    },
+    "/user/register/web/email": {
+        "200": "邮件已发送，请检查你的收件箱（包括垃圾邮件）",
+        "400": "你的邮箱不在支持的列表中，请输入学校提供的教育邮箱地址",
+        "401": "你的邮箱格式不正确，请检查",
+        "402": "请使用数字ID登录",
+        "500": "请输入你的教育邮箱"
+    },
+    "/user/register/web/verify": {
+        "400": "你的邮箱不在支持的列表中，请输入学校提供的教育邮箱地址",
+        "401": "验证码有误，请检查",
+        "402": "社团账号请使用账号密码登录",
+        "500": "你的邮箱不在支持的列表中，请输入学校提供的教育邮箱地址",
+        "501": "内部错误，请刷新后重试",
+        "502": "请输入验证码",
+        "503": "内部错误，请刷新后重试",
+        "504": "内部错误，请刷新后重试"
+    },
+    "/user/register/web/org": {
+        "400": "密码有误，请检查",
+        "401": "该账号不存在，请联系管理员",
+        "500": "请输入账号",
+        "501": "请输入密码"
+    },
+    "/user/register/web/sso": {
+        "400": "登录失败，请重试",
+        "401": "该账号不存在，请联系管理员"
+    },
+    "/org/article/post": {
+        "200": "发表成功",
+        "400": "链接格式不正确，请检查",
+        "401": "链接格式不正确，请检查",
+        "402": "链接格式不正确，请检查",
+        "500": "请输入文章链接",
+        "501": "请选择是否开启评论",
+        "502": "请输入树洞正文"
+    },
+    "/org/profile/update": {
+        "200": "保存成功",
+        "400": "功能不再支持跳转页面，请修改或移除",
+        "401": "功能不再支持跳转其他小程序，请修改或移除",
+        "402": "二级菜单至少需要一个二级选项",
+        "403": "功能类型有误",
+        "404": "轮播图不再支持跳转页面，请修改或移除",
+        "405": "轮播图不再支持跳转其他小程序，请修改或移除",
+        "406": "轮播图链接类型有误",
+        "500": "请输入社团简介",
+        "501": "请上传社团头像",
+        "502": "请上传背景图",
+        "503": "内部错误，请刷新后重试",
+        "504": "内部错误，请刷新后重试",
+        "505": "请输入功能名称",
+        "506": "请选择功能类型",
+        "507": "请在功能中输入文章链接",
+        "508": "请在功能中输入UNI树洞号",
+        "509": "请在功能列表中添加二级选项",
+        "510": "请上传轮播图图片",
+        "511": "请选择轮播图链接类型",
+        "512": "请在轮播图中输入文章链接",
+        "513": "请在轮播图中输入UNI树洞号"
+    }
+}
